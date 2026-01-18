@@ -69,3 +69,27 @@ header {
     color:white;
     margin-left: 8px;
 }
+.home-burger{
+    display: none;
+}
+/* Header responsive for mobile devices */
+
+@media screen and (max-width:576px){
+    .nav-links, .subscribe-btn{
+        display: none;
+    }
+    header{
+        height: 70px;
+
+    }
+    .logo{
+        margin-bottom:1.25rem;
+        margin-top: 1.25rem;
+        margin-left: 1rem;
+    } 
+    .home-burger{
+        display: block;
+        margin-top: 1.8rem;
+        margin-left: 11rem;
+    }
+}
