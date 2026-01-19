@@ -154,15 +154,16 @@ header {
 .li-on-sp {
     border-radius: 10000px;
     background: linear-gradient(47.64deg,
-    rgba(247, 233, 63, 1),
-    rgba(251, 9, 180, 1), 
-    rgba(145, 0, 248, 1));
+            rgba(247, 233, 63, 1),
+            rgba(251, 9, 180, 1),
+            rgba(145, 0, 248, 1));
     color: #ffffff;
     padding: .75rem 1.25rem .75rem 1.25rem;
     border: none;
     cursor: pointer;
 }
-.subs{
+
+.subs {
     padding: .75rem 1.25rem .75rem 1.25rem;
     border: none;
     cursor: pointer;
@@ -171,6 +172,7 @@ header {
     border: 1px solid #00FF88;
     background-color: transparent;
 }
+
 .new-badge {
     position: absolute;
     top: 1.875rem;
@@ -184,25 +186,72 @@ header {
     padding: .5rem 1rem;
 }
 
+/* About section */
+.about {
+    height: 720px;
+    background-color: #1A0B2E;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: capitalize;
+    margin-bottom: 1rem;
+}
+
+.about-info {
+    font-size: 1rem;
+    color: #ffffff;
+    line-height: 2rem;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.why-chose-us {
+    margin-top: 9.375;
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+}
+
+.why-chose-us h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #00FF88;
+}
+
+.why-chose-us p {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
 /* Header responsive for mobile devices */
 @media screen and (max-width:576px) {
-    
+
     .nav-links,
     .subscribe-btn {
         display: none;
     }
-    
+
     header {
         height: 4.375rem;
-        
+
     }
-    
+
     .logo {
         margin-bottom: 1.25rem;
         margin-top: 1.25rem;
         margin-left: 1rem;
     }
-    
+
     .home-burger {
         display: block;
         margin-top: 1.8rem;
@@ -210,7 +259,7 @@ header {
     }
 
     /* Banner section, I can't make it responsive no matter how hard i try */
-    .banner-section{
+    .banner-section {
         width: 100vw;
         margin: auto;
         height: 450px;
@@ -219,6 +268,7 @@ header {
         object-fit: cover;
         background-size: cover;
     }
+
     /* .image-group {
         position: relative;
         left: 10rem;
@@ -229,5 +279,27 @@ header {
         align-items: center;
         justify-content: center;
     } */
+    .about-title {
+        font-size: 32px;
+        font-weight: bold;
+        color: #ffffff;
+        text-transform: capitalize;
+        margin-bottom: 1rem;
+    }
+    .about-info{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        line-height: 2rem;
+        line-height: 1.5625rem;
+        padding: 0 0.3125rem;
+    }
+    .why-chose-us{
+        margin-top: 5rem;
+        margin-bottom: 4rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
 }
-
