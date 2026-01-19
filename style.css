@@ -11,6 +11,7 @@
     font-optical-sizing: auto;
     font-style: normal;
 }
+
 /* Header section */
 header {
     width: 100%;
@@ -28,8 +29,9 @@ header {
     font-size: 2rem;
     margin-top: 1.875rem;
 }
+
 .logo span {
-    background: linear-gradient(135deg,#FF0080,#7928CA);
+    background: linear-gradient(135deg, #FF0080, #7928CA);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -40,6 +42,7 @@ header {
     gap: 2rem;
     margin-top: 2rem;
 }
+
 .nav-links li {
     list-style: none;
 }
@@ -49,47 +52,182 @@ header {
     color: #ffffff;
     font-size: 1rem;
 }
-.subscribe-btn button{
-    background: linear-gradient(
-        90deg,
-        #ffeb3b,
-        #ff2fb0,
-        #7a00ff
-    );
+
+.subscribe-btn button {
+    background: linear-gradient(90deg,
+            #ffeb3b,
+            #ff2fb0,
+            #7a00ff);
     padding: 1.125rem 3rem;
     border: none;
+    cursor: pointer;
     border-radius: 999px;
-    font-size: 1.3rem;
     font-weight: 600px;
+    font-size: 1.3rem;
     color: white;
     margin-top: 1rem;
-    cursor: pointer;
 }
-.fa-arrow-right{
-    color:white;
+
+.fa-arrow-right {
+    color: white;
     margin-left: 8px;
 }
-.home-burger{
+
+.home-burger {
     display: none;
 }
-/* Header responsive for mobile devices */
 
-@media screen and (max-width:576px){
-    .nav-links, .subscribe-btn{
+.banner-section {
+    width: 100%;
+    max-width: 1600px;
+    min-width: 760px;
+    margin: 0 auto;
+    aspect-ratio: 1600 / 760;
+    background-image: url('./assets/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.circle-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.mic-img {
+    position: absolute;
+    z-index: 2;
+    left: 7.1875rem;
+    top: 5.3125rem;
+}
+
+.circle-img img,
+.mic-img img {
+    width: 100%;
+    height: auto;
+}
+
+.image-group {
+    position: relative;
+    left: 35.625rem;
+    top: 2.5rem;
+    width: clamp(300px, 45%, 600px);
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-content {
+    position: absolute;
+    top: 27.5rem;
+    left: 27.5rem;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.title {
+    color: rgba(255, 255, 255, 1);
+    font-size: 3.125rem;
+    font-weight: 800;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.section-info {
+    color: rgba(255, 255, 255, 1);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.li-on-sp {
+    border-radius: 10000px;
+    background: linear-gradient(47.64deg,
+    rgba(247, 233, 63, 1),
+    rgba(251, 9, 180, 1), 
+    rgba(145, 0, 248, 1));
+    color: #ffffff;
+    padding: .75rem 1.25rem .75rem 1.25rem;
+    border: none;
+    cursor: pointer;
+}
+.subs{
+    padding: .75rem 1.25rem .75rem 1.25rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 10000px;
+    color: #00FF88;
+    border: 1px solid #00FF88;
+    background-color: transparent;
+}
+.new-badge {
+    position: absolute;
+    top: 1.875rem;
+    left: 16.5rem;
+    font-size: 1.19;
+    font-weight: 600;
+    color: #1A0B2E;
+    background-color: #00FF88;
+    border: none;
+    border-radius: 999px;
+    padding: .5rem 1rem;
+}
+
+/* Header responsive for mobile devices */
+@media screen and (max-width:576px) {
+    
+    .nav-links,
+    .subscribe-btn {
         display: none;
     }
-    header{
-        height: 70px;
-
+    
+    header {
+        height: 4.375rem;
+        
     }
-    .logo{
-        margin-bottom:1.25rem;
+    
+    .logo {
+        margin-bottom: 1.25rem;
         margin-top: 1.25rem;
         margin-left: 1rem;
-    } 
-    .home-burger{
+    }
+    
+    .home-burger {
         display: block;
         margin-top: 1.8rem;
         margin-left: 11rem;
     }
+
+    /* Banner section, I can't make it responsive no matter how hard i try */
+    .banner-section{
+        width: 100vw;
+        margin: auto;
+        height: 450px;
+        background-image: url(./assets/hero-bg.png);
+        background-position: center;
+        object-fit: cover;
+        background-size: cover;
+    }
+    /* .image-group {
+        position: relative;
+        left: 10rem;
+        top: 2.5rem;
+        width: clamp(300px, 45%, 600px);
+        aspect-ratio: 1 / 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    } */
 }
+
