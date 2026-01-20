@@ -14,7 +14,7 @@
 
 /* Header section */
 header {
-    width: 100%;
+    max-width: 100%;
     margin: 0 auto;
     background-color: #1A0B2E;
     display: flex;
@@ -79,8 +79,6 @@ header {
 
 .banner-section {
     width: 100%;
-    max-width: 1600px;
-    min-width: 760px;
     margin: 0 auto;
     aspect-ratio: 1600 / 760;
     background-image: url('./assets/hero-bg.png');
@@ -110,8 +108,8 @@ header {
 
 .circle-img img,
 .mic-img img {
-    width: 100%;
-    height: auto;
+    /* width: 100%;
+    height: auto; */
 }
 
 .image-group {
@@ -361,29 +359,57 @@ header {
 /* Forth section host  */
 .forth-section{
     background-color: #1A0B2E;
+    padding-bottom: 40px;
+
+}
+.section-title{
+    text-align: center;
+    color: #FFFFFF;
+    padding-bottom: 2.5rem;
+    font-size: 3rem;
+    font-weight: bold;
 }
 .meet-the-host{
     margin: 0 200px;
     align-items: center;
-    justify-content: center;
     display: flex;
     flex-direction: row;
-    gap: 24px;
+    gap: 1.5rem;
     justify-content: center;
+    background-color: #351165;
+    border-radius: 4.375rem;
+    padding: 2.5rem;
 }
 .host-social-links li{
     list-style: none;
-    /* padding-top: 16px; */
+    width: 2.5rem;
+    height: 2.5rem;
     border: 1px solid #533C72;
-
-    
+    text-align: center;
+    padding-top: .5625rem;
+    border-radius: 50%;
 }
 .host-social-links{
     display: flex;
     flex-direction: row;
-    gap: 16px;
-    width: 40px;
-    height: 40px;
+    gap: 1rem;
+}
+.name{
+    font-size: 2rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    padding-bottom: 1rem;
+}
+.host-title{
+    line-height: 1.5rem;
+    color: #FFFFFF;
+    padding-bottom: 1rem;
+}
+
+footer{
+    background-image: url(./assets/footer-bg.png);
+    background-position: ;
+    width: 100%;
 }
 
 /* Header responsive for mobile devices */
@@ -421,17 +447,20 @@ header {
         object-fit: cover;
         background-size: cover;
     }
-
-    /* .image-group {
+    .image-group {
         position: relative;
-        left: 10rem;
+        left: 30px;
         top: 2.5rem;
         width: clamp(300px, 45%, 600px);
         aspect-ratio: 1 / 1;
         display: flex;
         align-items: center;
         justify-content: center;
-    } */
+    }
+    .circle-img, .mic-img{
+        width: 200px;
+        height: 200px;
+    }
     .about-title {
         font-size: 32px;
         font-weight: bold;
@@ -462,8 +491,8 @@ header {
     .w-c-t-title {
         width: 100%;
         text-align: center;
-        font-size: 32px;
-        margin-top: 25px;
+        font-size: 2rem;
+        margin-top: 1.5625rem;
     }
 
     .cards {
@@ -483,9 +512,29 @@ header {
     .episodes-card {
         display: grid;
         grid-template-columns: repeat(1, 1fr);
-        gap: 30px;
+        gap: 2rem;
     }
     .third-section h1{
-        font-size: 32px;
+        font-size: 2rem;
+    }
+    .meet-the-host {
+        margin: 0 1.25rem;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .host-details{
+        /* padding-left: ; */
+        text-align: center;
+    }
+    .host-social-links{
+        /* padding: 0 108px; */
+        padding-left: 3.5625rem;
+    }
+    .section-title{
+        font-size: 2rem;
+    }
+    .name{
+        font-size: 1.5rem;
     }
 }
