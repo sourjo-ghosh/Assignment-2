@@ -215,10 +215,10 @@ header {
 }
 
 .why-chose-us {
-    margin-top: 9.375;
     display: flex;
     flex-direction: row;
     gap: 5rem;
+    margin-top: 9.375rem;
 }
 
 .why-chose-us h1 {
@@ -231,6 +231,159 @@ header {
     margin-top: 1rem;
     font-size: 1rem;
     color: #ffffff;
+}
+
+/* Why choose techwave */
+.why-choose-techwave {
+    width: 100%;
+    min-height: 220vh;
+    background-color: #230E3D;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.w-c-t-title {
+    /* margin-bottom: 7.5rem; */
+    font-size: 3rem;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.cards {
+    padding: 7.5rem 12.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.card1 {
+    grid-column: span 1;
+    grid-row: span 2;
+}
+
+.card2 {
+    grid-column: span 2;
+}
+
+.card3 {
+    grid-column: span 2;
+}
+
+.card4 {
+    grid-column: span 2;
+}
+
+.card5 {
+    grid-row: span 1;
+    grid-column: span 1;
+}
+
+.card {
+    background-color: #351165;
+    padding: 2.5rem;
+    border-radius: 2.5rem;
+}
+
+.card img {
+    padding: 1rem;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    padding-bottom: 1rem;
+}
+
+.card p {
+    line-height: 1.5rem;
+    color: #FFFFFF;
+    font-size: 1rem;
+}
+
+.card1 img {
+    padding-top: 6.6875rem;
+}
+
+/* Third section - Featured Episodes */
+.third-section {
+    width: 100%;
+    background-color: #1A0B2E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 200px;
+}
+
+.third-section h1 {
+    text-align: center;
+    padding-bottom: 40px;
+    font-size: 48px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.episodes-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.third-card h2 {
+    padding-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.third-card p {
+    font-size: 16px;
+    color: #ffffff;
+    padding-top: 12px;
+}
+
+.third-card .time {
+    color: #00FF88;
+}
+
+.third-card {
+    background-color: #250D44;
+    border-radius: 20px;
+}
+.episode-card-content {
+    padding: 10px 20px;
+}
+
+/* Forth section host  */
+.forth-section{
+    background-color: #1A0B2E;
+}
+.meet-the-host{
+    margin: 0 200px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    justify-content: center;
+}
+.host-social-links li{
+    list-style: none;
+    /* padding-top: 16px; */
+    border: 1px solid #533C72;
+
+    
+}
+.host-social-links{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    width: 40px;
+    height: 40px;
 }
 
 /* Header responsive for mobile devices */
@@ -286,7 +439,8 @@ header {
         text-transform: capitalize;
         margin-bottom: 1rem;
     }
-    .about-info{
+
+    .about-info {
         display: flex;
         justify-content: center;
         text-align: center;
@@ -294,12 +448,44 @@ header {
         line-height: 1.5625rem;
         padding: 0 0.3125rem;
     }
-    .why-chose-us{
+
+    .why-chose-us {
         margin-top: 5rem;
         margin-bottom: 4rem;
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
         align-items: center;
+    }
+
+    /* Why choose Techwave */
+    .w-c-t-title {
+        width: 100%;
+        text-align: center;
+        font-size: 32px;
+        margin-top: 25px;
+    }
+
+    .cards {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card {
+        width: 400px;
+        height: 400px;
+    }
+
+    .card img {
+        padding: 1rem;
+    }
+/* Featured Episodes section */
+    .episodes-card {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+    }
+    .third-section h1{
+        font-size: 32px;
     }
 }
